@@ -51,7 +51,7 @@ Functional programming favors:
 Inheritance: any function can be added to an object in the form of a property. The inherited function acts as any other property, including property shadowing. When inherited functions are executed, the value of `this` points to the inheriting object rather than the prototype object. 
 
 
-Discussion Questions:
+## Discussion Questions:
 
 1. What is one benefit of JavaScript not enforcing type?
 - It allows you to change types on the fly as needed, creating flexibility in your code.
